@@ -6,12 +6,21 @@
 
 # Introduction
 Welcome to this tutorial for using virtual reality within Unity.
-This tutorial is meant for people who have an interest in virtual reality and want to get started with some development tools themselves
+This tutorial is meant for people who have an interest in virtual reality and want to get started with some development tools themselves.
+This will only work for headsets that support SteamVR.
 
 # Table of contents
 [1 Rerequisites](#1-rerequisites)
 
-[2 Create your own project]()
+[2 Create your own project](#2-create-your-own-project)
+
+[3 Add VR functionality](#3-add-vr-functionality)
+
+[4 (Optional) Example Scene](#4-optional-example-scene)
+
+[5 Working with Janskerhof VR](#5-working-with-janskerhof-vr)
+
+[6 Further reading](#6-further-reading)
 
 ## 1 Prerequisites
 * Unity Hub and an installation of Unity 2019.3.*, more info on the [Unity Manual](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html
@@ -33,8 +42,11 @@ This tutorial is meant for people who have an interest in virtual reality and wa
 Valve was kind enough to create a whole load of functional assets to the SteamVR plugin. I will explain some of those assets here as they are very fun and helpful to explore.
 1. Go to the **Project tab** and explore to the Assets/InteractionSystem/Samples folder and open the Interactios_Example scene
 1. Hit the play button at the top of the Unity window and you can play around with all the fun little interactables
-1. 
+1. _Further detail about interactables needed_
 
 ## 5 Working with Janskerhof VR
 _Further implementation needed for this sections_
 
+## 6 Further reading
+* [SteamVR plugin tutorials by Valve](https://valvesoftware.github.io/steamvr_unity_plugin/tutorials/intro.html)
+* [Guide to using the SteamVR input system](https://medium.com/@sarthakghosh/a-complete-guide-to-the-steamvr-2-0-input-system-in-unity-380e3b1b3311)
