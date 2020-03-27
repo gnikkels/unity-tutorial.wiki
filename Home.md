@@ -10,7 +10,7 @@ This tutorial is meant for people who have no experience in game development and
 This will only work for headsets that support SteamVR.
 
 # Table of contents
-[1 Rerequisites](#1-rerequisites)
+[1 Prerequisites](#1-prerequisites)
 
 [2 Create your own project](#2-create-your-own-project)
 
