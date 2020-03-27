@@ -23,7 +23,7 @@ This will only work for headsets that support SteamVR.
 [6 Further reading](#6-further-reading)
 
 ## 1 Prerequisites
-* Unity Hub and an installation of Unity 2019.3.*, more info on the [Unity Manual](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html)
+* Unity Hub and an installation of Unity 2019.3.*, more info in the [Unity Manual](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html)
 * Steam and SteamVR if you have a virtual reality headset (which is not needed to develop for VR although recommended), more info on this [Steam page](https://store.steampowered.com/app/250820/SteamVR/)
 * (Optional) If you want to work with Janskerkhof VR you need to install any Git client, more info on the [Git website](https://git-scm.com/downloads/guis)
 * Some experience with 3D software is recommended but not required
