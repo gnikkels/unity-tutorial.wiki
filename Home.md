@@ -6,7 +6,7 @@
 
 # Introduction
 Welcome to this tutorial for using virtual reality within Unity.
-This tutorial is meant for people who have an interest in virtual reality and want to get started with some development tools themselves.
+This tutorial is meant for people who have no experience in game development and/or virtual reality and want to get started with some development tools themselves.
 This will only work for headsets that support SteamVR.
 
 # Table of contents
