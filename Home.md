@@ -33,14 +33,14 @@ This will only work for headsets that support SteamVR.
 1. Use the **3D template**, give the project a proper name and location and click **create**
 
 ## 3 Add VR functionality
-1. Go to the **Asset store** tab, if you cannot find it press 
+1. Go to the **Asset store** tab (if you cannot find it press Ctrl+9)
 1. Search for the **SteamVR Plugin** by Valve Corporation
 1. **Import** it into your project
 1. If a window with recommended projects settings pops up hit **Accept All**
 
 ## 4 (Optional) Example Scene
 Valve was kind enough to create a whole load of functional assets to the SteamVR plugin. I will explain some of those assets here as they are very fun and helpful to explore.
-1. Go to the **Project tab** and explore to the Assets/InteractionSystem/Samples folder and open the Interactios_Example scene
+1. Go to the **Project tab** (if you cannot find it press Ctrl+5) and explore to the Assets/InteractionSystem/Samples folder and open the Interactios_Example scene
 1. Hit the **play button** at the top of the Unity window and you can play around with all the fun little interactables
 1. _Further detail about interactables needed_
 
