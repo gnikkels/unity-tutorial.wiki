@@ -33,7 +33,7 @@ This will only work for headsets that support SteamVR.
 1. Use the **3D template**, give the project a proper name and location and click **create**
 
 ## 3 Add VR functionality
-1. Go to the Asset store tab, if you cannot find it press 
+1. Go to the **Asset store** tab, if you cannot find it press 
 1. Search for the SteamVR Plugin by Valve Corporation
 1. **Import** it into your project
 1. If a window with recommended projects settings pops up hit **Accept All**
