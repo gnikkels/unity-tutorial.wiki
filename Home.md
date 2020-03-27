@@ -1,5 +1,7 @@
 **TODO: Add screenshots for crucial steps for the final version of the blog**
+
 **TODO: Add more links for further reading for the final version of the blog**
+
 **TODO: Add section about JanskerkhofVR after the prototype is finished**
 
 # Introduction
@@ -8,6 +10,7 @@ This tutorial is meant for people who have an interest in virtual reality and wa
 
 # Table of contents
 [1 Rerequisites](#1-rerequisites)
+
 [2 Create your own project]()
 
 ## 1 Prerequisites
