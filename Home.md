@@ -1,9 +1,3 @@
-**TODO: Add screenshots for crucial steps for the final version of the blog**
-
-**TODO: Add more links for further reading for the final version of the blog**
-
-**TODO: Add section about JanskerkhofVR after the prototype is finished**
-
 # Introduction
 Welcome to this tutorial for using virtual reality within Unity.
 This tutorial is meant for people who have no experience in game development and/or virtual reality and want to get started with some development tools themselves.
