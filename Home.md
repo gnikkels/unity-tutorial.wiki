@@ -66,7 +66,7 @@ Valve was kind enough to add a whole load of functional assets to the SteamVR pl
 ## 5 Working with Janskerhof VR
 1. Clone the source project using Git
 2. Open the project using Unity hub and an installation of Unity 2019.3.1f1
-3. See this [Wiki page](/Janskerkhof-VR) for details on the project
+3. See this [Wiki page](Janskerkhof-VR) for details on the project
 
 ## 6 Further reading
 * [Unity Learn - Beginners guide provided by Unity](https://learn.unity.com/)
