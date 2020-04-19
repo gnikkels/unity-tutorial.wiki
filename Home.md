@@ -30,26 +30,41 @@ This will only work for headsets that support SteamVR.
 
 ## 2 Create your own project
 ![Select install](https://i.imgur.com/hvp7BiU.png)
+
 ![Select install](https://i.imgur.com/O5hQzJN.png)
+
 1. Open the Unity Hub create a **new project** using the 2019.3.* installation
+
 ![Create project](https://i.imgur.com/w5Gku0D.png)
+
 1. Use the **3D template**, give the project a proper name and location and click **create**
 
 ## 3 Add VR functionality
+
 ![Asset Store](https://i.imgur.com/VnlfL2V.png)
+
 1. Go to the **Asset store** tab (if you cannot find it press Ctrl+9)
 1. Search for the **SteamVR Plugin** by Valve Corporation
+
 ![Import asset](https://i.imgur.com/DCLe0rz.png)
+
 ![Import files](https://i.imgur.com/SsqrmS6.png)
+
 1. **Import** it into your project
+
 ![You made the right choice!](https://i.imgur.com/x86nraw.png)
+
 1. If a window with recommended projects settings pops up hit **Accept All**
 
 ## 4 (Optional) Example Scene
 Valve was kind enough to add a whole load of functional assets to the SteamVR plugin. I will explain some of those assets here as they are very fun and helpful to explore.
+
 ![Sample scene](https://i.imgur.com/O813jSa.png)
+
 1. Go to the **Project tab** (if you cannot find it press Ctrl+5) and explore to the Assets/InteractionSystem/Samples folder and open the Interactios_Example scene
+
 ![Play](https://i.imgur.com/N5MUYUV.png)
+
 1. Hit the **play button** at the top of the Unity window and you can play around with all the fun little interactables
 1. Explore the project hierarchy and mess with the settings of the objects to figure out what they do
 1. Go to [further reading](#6-further-reading) to learn more about Unity and VR development
