@@ -71,7 +71,7 @@ _Note: If you do not have a VR headset you can skip this parts, you will get som
 To start developing for VR you could either create your own project from scratch and mess around with some samples in VR that can help you get started, or download the Past Reality project and open that to start contributing to the project.
 
 1. To create your own project from scratch follow the instructions on the [new project Wiki page](Create-a-new-project).
-2. To download and open Past Reality follow the instructions on the [Past Reality Wiki page](Past Reality).
+2. To download and open Past Reality follow the instructions on the [Past Reality Wiki page](Past-Reality).
 
 
 ## 4 Further reading
