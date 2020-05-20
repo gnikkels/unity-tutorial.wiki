@@ -83,7 +83,7 @@ _Note: Make sure not to turn off your computer or Git bash during the download o
 - The objects called 1000, 1200, 1700, 1900 are the different timelines of Janskerkhof. In the game you can create portals to go to the next or previous timeline.
 - The "GameController" object contains all the objects that control the events within the game such as creating portals, moving stones to build the church, starting the storm, and teleporting to the plane.
 
-3. Go to [further reading](Home/#6-further-reading) to learn more about Unity and VR development.
+3. Go to [further reading](Home/#4-further-reading) to learn more about Unity and VR development.
 
 
 ## 6 Uploading your changes
