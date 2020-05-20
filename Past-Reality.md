@@ -48,7 +48,7 @@ Now we're going to use Git to download the project source.
 
 ![Git Bash](https://i.imgur.com/a28yz49.png)
 
-3. A window should pop open like picture above, this is the Git Bash application. Here you can use Git to download the project source. To do that you need to type `git clone [URL]` where [URL] should be replaced, including the brackets, with your project URL you just saved. In my case "https://git.science.uu.nl/g.nikkels/past-reality.git" (without the quotation marks), so for me the full command would be `git clone https://git.science.uu.nl/g.nikkels/past-reality.git`. If you completed your command, hit enter and it should start downloading the project files.
+3. A window should pop open like picture above, this is the Git Bash application. Here you can use Git to download the project source. To do that you need to type `git clone [URL]` where `[URL]` should be replaced, including the brackets, with your project URL you just saved. In my case "https://git.science.uu.nl/g.nikkels/past-reality.git" (without the quotation marks), so for me the full command would be `git clone https://git.science.uu.nl/g.nikkels/past-reality.git`. If you completed your command, hit enter and it should start downloading the project files.
 
 _Note: Make sure not to turn off your computer or Git bash during the download or it with fail._
 
@@ -95,7 +95,7 @@ Once you've mastered the ropes of the Unity game engine and created some of your
 
 2. When the Git Bash window has opened you need to type `git add .` and press enter to start tracking all your changes.
 
-3. Once that has completed you need to type `git commit -m "[message]"` where [message] should be replaced, including brackets excluding quotation marks, by single sentence describing your changes. Then press enter to start the commit command.
+3. Once that has completed you need to type `git commit -m "[message]"` where `[message]` should be replaced, including brackets excluding quotation marks, by single sentence describing your changes. Then press enter to start the commit command.
 
 4. Then you should type `git push origin master` to upload your changes with your message to the fork on Gitlab.
 
