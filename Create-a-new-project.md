@@ -39,4 +39,4 @@ Valve was kind enough to add a whole load of functional assets to the SteamVR pl
 
 2. Hit the **play button** at the top of the Unity window and you can play around with all the fun little interactables.
 3. Explore the project hierarchy and mess with the settings of the objects to figure out what they do.
-4. Go to [further reading](Home/#6-further-reading) to learn more about Unity and VR development.
+4. Go to [further reading](Home/#4-further-reading) to learn more about Unity and VR development.
